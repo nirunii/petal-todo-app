@@ -159,4 +159,4 @@ Five tables: `users`, `projects`, `tasks`, `subtasks` and `notes`. Deleting a us
 
 ## Author
 
-Built by **YOUR NAME** · [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE) · [GitHub](https://github.com/YOUR-USERNAME)
+Built by **Niruni** · [LinkedIn](https://www.linkedin.com/in/j-m-u-niruni-prabhasha-a42668343/) · [GitHub](https://github.com/nirunii)
