@@ -2,7 +2,7 @@
 
 **Plan your day, gently.** Petal is a full-stack to-do and notes app with a calm, mobile-style interface. Tasks and notes live in one place, organised by colour-coded projects.
 
-**Live demo:** https://YOUR-USERNAME.github.io/petal-todo-app/ *(runs in your browser; data is saved only on your device)*
+**Live demo:** Live demo: Live demo: https://nirunii.github.io/petal-todo-app/ *(runs in your browser; data is saved only on your device)*
 
 <p align="center">
   <img src="screenshots/welcome.png" width="19%" alt="Welcome screen" />
@@ -40,7 +40,7 @@
 ### 1. Clone and create the database
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/petal-todo-app.git
+git clone git clone https://github.com/nirunii/petal-todo-app.git 
 cd petal-todo-app
 createdb petal
 ```
